@@ -13,7 +13,7 @@
 ![image](https://user-images.githubusercontent.com/87066883/219983379-e763ea27-e9e3-488a-b5b4-6f06152b4890.png)
 ##2. Git Desktop 혹은 Git Bash를 통해 업로드한다.
 
-# 3. Pull Request(PR)를 날립니다.
+# 3. Pull Request(PR)
  이 과정은 본인 레포지토리의 변경 사항을 메인 레포지토리에 반영하는 과정입니다.
 ### 1. `drown-ed/Algorithm_Study` 레포지토리에 들어가 Pull Request를 누릅니다.
 ![image](https://user-images.githubusercontent.com/87066883/219983481-ec385ad2-a329-447d-8267-e2559b795bfb.png)
