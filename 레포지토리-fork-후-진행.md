@@ -1,4 +1,4 @@
-# 1. fork
+# 1. fork (최초 한 번만 진행)
 
 ### drown-ed/Algorithm_Study를 fork 합니다.
 
