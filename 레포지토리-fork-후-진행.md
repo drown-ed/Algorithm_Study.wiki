@@ -1,4 +1,6 @@
-# 1. drown-ed/Algorithm_Study를 fork합니다.
+# 1. fork
+
+### drown-ed/Algorithm_Study를 fork 합니다.
 
 ![image](https://user-images.githubusercontent.com/87066883/219983227-686430c3-57a5-4383-b584-cdc9a7200012.png)
 
