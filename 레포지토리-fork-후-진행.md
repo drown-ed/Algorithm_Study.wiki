@@ -9,9 +9,9 @@
 # 2. 파일 업로드
 파일을 본인 레포지토리에 업로드합니다.  
 업로드하는 방법은 여러 갈래가 있습니다. 본인이 편하신 방법으로 진행해주세요.  
-### 1. 아래와 같이 '본인' 레포지토리에서 Upolad files를 통해 파일을 업로드한다.  
+#### 1. 아래와 같이 '본인' 레포지토리에서 Upolad files를 통해 파일을 업로드한다.  
 ![image](https://user-images.githubusercontent.com/87066883/219983379-e763ea27-e9e3-488a-b5b4-6f06152b4890.png)
-### 2. Git Desktop 혹은 Git Bash를 통해 업로드한다.
+#### 2. Git Desktop 혹은 Git Bash를 통해 업로드한다.
 
 # 3. Pull Request(PR)
  이 과정은 본인 레포지토리의 변경 사항을 메인 레포지토리에 반영하는 과정입니다.
